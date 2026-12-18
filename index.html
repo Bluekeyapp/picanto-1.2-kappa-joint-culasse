@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Joint de culasse Picanto</title>
+<meta name="claude:search" content="Guide d’atelier en français pour changer le joint de culasse d’une Kia Picanto 1.2 Kappa, moteur dans la voiture. Une fenêtre par étape, de la dépose au premier démarrage, avec le pourquoi de chaque étape, les dessins du manuel, les couples de serrage, un schéma des 10 vis à suivre vis par vis et un minuteur pour la pâte à joint. L’accueil bleu montre un joint de culasse dont les quatre cylindres se remplissent avec l’avancement. Ressemble à un assistant de réparation pas à pas.">
+<meta name="description" content="Changer le joint de culasse d’une Kia Picanto 1.2 MPI Kappa (2012-2016), moteur dans la voiture, une étape par fenêtre.">
+<meta name="theme-color" content="#1F3FB5">
+<meta name="format-detection" content="telephone=no">
+<meta name="mobile-web-app-capable" content="yes">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://bluekeyapp.github.io/picanto-1.2-kappa-joint-culasse/">
+<meta property="og:title" content="Changer le joint de culasse d’une Picanto 1.2">
+<meta property="og:description" content="Le guide pas à pas sur téléphone : une fenêtre par étape, avec le dessin, le pourquoi et le couple de serrage.">
+<meta property="og:image" content="https://bluekeyapp.github.io/picanto-1.2-kappa-joint-culasse/partage.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icone-192.png">
+<link rel="apple-touch-icon" href="icone-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Culasse">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-s="accueil">
+
+<nav id="nav" aria-label="Navigation">
+  <a href="#accueil" data-s="accueil"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Accueil</a>
+  <a href="#etapes" data-s="etapes"><svg viewBox="0 0 24 24"><path d="M4 6l1.5 1.5L8 5M4 12.500l1.500 1.500L8 11.500M4 19l1.500 1.500L8 18M12 6.500h8M12 13h8M12 19.500h8"/></svg>Étapes</a>
+  <a href="#couples" data-s="couples"><svg viewBox="0 0 24 24"><path d="M14.500 4.500a5 5 0 0 0-4 7L4 18l2 2 6.500-6.500a5 5 0 0 0 7-4L16 11l-3-3z"/></svg>Couples</a>
+  <a href="#preparer" data-s="preparer"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6zM9 8V6a3 3 0 0 1 6 0v2"/></svg>Préparer</a>
+</nav>
+
+<main>
+<!-- Accueil -->
+<section class="scr" id="s-accueil">
+  <div class="blue">
+    <header class="hh">
+      <div><h1>Joint de culasse</h1><p>Kia Picanto 1.2 Kappa, moteur dans la voiture</p></div>
+      <button type="button" class="aa">Aa</button>
+    </header>
+    <div id="carte"></div>
+    <div class="cta"><button type="button" class="go" id="go"></button></div>
+  </div>
+  <div class="wrap">
+    <h2>Avant de commencer</h2>
+    <div class="rows">
+      <a href="#avant"><b>Est-ce bien le joint ?</b><span>Les signes, et 3 contrôles avant de tout démonter</span></a>
+      <a href="#achats"><b>À acheter</b><span id="nach"></span></a>
+      <a href="#outils"><b>Outils</b><span>Dont un adaptateur d’angle et un bloque-volant</span></a>
+    </div>
+    <p class="facts">Travail difficile : comptez environ 2 jours, et une deuxième personne pour lever la culasse.</p>
+    <p>Seulement pour le moteur 1.2 essence (code G4LA), pas pour le 1.0.</p>
+    <div id="web" hidden>
+      <p id="inst">Pour l’ouvrir au garage sans internet : dans le menu du navigateur, touchez « Sur l’écran d’accueil ».</p>
+      <button type="button" class="sec" id="share">Partager le guide</button>
+    </div>
+    <p class="fine">Traduction non officielle des sections « Engine Mechanical System G 1.2 MPI KAPPA » et « Fuel System » du manuel d’atelier Kia Picanto 2012-2016. Les « Conseils atelier » ne viennent pas de Kia. En cas de doute, vérifiez dans le manuel d’origine. Les dessins et les données d’origine appartiennent à Kia. Vos coches restent sur cet appareil.</p>
+    <button type="button" class="txt" id="rstall">Effacer toutes les coches</button>
+  </div>
+</section>
+
+<!-- Étapes -->
+<section class="scr" id="s-etapes" hidden>
+  <div class="wrap">
+    <h1>Étapes</h1>
+    <div class="seg" id="segp"></div>
+    <div id="plan"></div>
+  </div>
+</section>
+
+<!-- Couples -->
+<section class="scr" id="s-couples" hidden>
+  <div class="wrap"><h1>Couples de serrage</h1><div class="cpl"></div></div>
+</section>
+
+<!-- Préparer -->
+<section class="scr" id="s-preparer" hidden>
+  <div class="wrap">
+    <h1>Préparer</h1>
+    <div class="seg" id="segq"><a href="#avant">Diagnostic</a><a href="#achats">Achats</a><a href="#outils">Outils</a></div>
+
+    <div class="pane" id="p-avant">
+      <h2>Est-ce bien le joint ?</h2>
+      <p>Le travail prend deux jours : confirmez d’abord la panne.</p>
+      <h3>Signes typiques</h3>
+      <ul class="dl">
+        <li>Le niveau de liquide baisse sans fuite visible.</li>
+        <li>Fumée blanche à l’échappement, qui sent le sucré, surtout moteur froid.</li>
+        <li>Bulles dans le vase d’expansion moteur tournant, durites très dures.</li>
+        <li>Surchauffe, ratés d’allumage avec perte de liquide (cas cité par le manuel Kia).</li>
+        <li>Huile beige ou « mayonnaise » sur la jauge, ou huile dans le liquide.</li>
+      </ul>
+      <h3>Contrôle 1 : la compression</h3>
+      <div class="tq"><div><span>Pression normale</span><b>1373 kPa (≈ 13,7 bar)</b></div><div><span>Minimum</span><b>1226 kPa (≈ 12,3 bar)</b></div><div><span>Écart maxi entre cylindres</span><b>98 kPa (≈ 1,0 bar)</b></div></div>
+      <p>À mesurer moteur chaud, papillon ouvert en grand, injecteurs débranchés, batterie bien chargée.</p>
+      <p>Un cylindre est faible ? Versez un peu d’huile moteur par le trou de bougie et mesurez encore. Si la valeur remonte, ce sont les segments ou le cylindre. Si elle reste basse, c’est une soupape ou le joint.</p>
+      <p>Deux cylindres voisins faibles avec des valeurs proches : le joint a souvent lâché entre eux.</p>
+      <h3>Contrôle 2 : des gaz dans le liquide ?</h3>
+      <div class="nt tip"><b>Conseil atelier, hors manuel</b><p>Un testeur CO₂ à liquide bleu se pose sur le vase d’expansion, moteur chaud. S’il devient jaune, des gaz de combustion passent dans le circuit : c’est le joint, ou une culasse fissurée.</p></div>
+      <h3>Contrôle 3 : les autres causes</h3>
+      <div class="nt tip"><b>Conseil atelier, hors manuel</b><p>De l’huile dans les puits de bougies vient souvent du joint de couvre-culasse durci, pas du joint de culasse. Une baisse de liquide peut aussi venir de la pompe à eau, du radiateur ou du chauffage : cherchez des traces sous la voiture et sur le tapis passager. Un peu de « mayonnaise » sous le bouchon d’huile seule peut être de la condensation (petits trajets).</p></div>
+      <h3>La culasse en pièces</h3>
+      <button type="button" class="im" data-im="p045_383"><img src="img/p045_383.webp" width="1402" height="1268" loading="lazy" alt="Vue éclatée de la culasse"></button>
+      <p class="fine">17 : vis de culasse. 18 : culasse. 21 : joint de culasse.</p>
+    </div>
+
+    <div class="pane" id="p-achats" hidden>
+      <h2>À acheter</h2>
+      <div class="nt tip"><b>Conseil atelier, hors manuel</b><p>Un kit « joint de culasse + vis » pour G4LA coûte moins cher que les pièces à l’unité. Vérifiez le code moteur gravé sur le bloc avant de commander : le kit du 1.0 (3 cylindres) ne va pas.</p></div>
+      <div class="buy" id="buy"></div>
+      <button type="button" class="sec" id="cp">Copier ce qui reste à acheter</button>
+    </div>
+
+    <div class="pane" id="p-outils" hidden>
+      <h2>Outils</h2>
+      <ul class="dl">
+        <li>Clé dynamométrique (de 4 à 110 N·m environ, en deux clés si besoin) et douilles métriques</li>
+        <li>Adaptateur de serrage angulaire (Kia 09221-4A000) ou rapporteur d’angle</li>
+        <li>Bloque-volant (Kia 09231-2B100), pour la vis de poulie de vilebrequin</li>
+        <li>Cric, deux chandelles, cales de roues et clé de roue</li>
+        <li>Clé à bougie de 16 mm</li>
+        <li>Clé à filtre à huile (Kia 09263-02000)</li>
+        <li>Cric et cale en caoutchouc pour soutenir le moteur sous le carter d’huile</li>
+        <li>Règle de précision et jeu de cales d’épaisseur</li>
+        <li>Grattoir en plastique, lames de rasoir neuves, solvant, chiffons propres</li>
+        <li>Seringue, pour vider les trous des vis</li>
+        <li>Carton à 16 cases, pour les linguets et les poussoirs</li>
+        <li>Bacs de vidange (huile et liquide), entonnoir</li>
+        <li>Sachets numérotés 1 à 9, marqueur, ruban de masquage, carton, peinture blanche</li>
+        <li>Housses d’ailes, lampe, gants, lunettes</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Fenêtre d'étape -->
+<section class="scr" id="s-pas" hidden>
+  <header class="ph">
+    <a class="ic" href="#accueil" aria-label="Quitter les étapes"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+    <a class="pt" id="pt" href="#etapes"><b></b><span></span></a>
+    <button type="button" class="aa">Aa</button>
+    <button type="button" class="nm" id="nm" aria-label="Couples de serrage">N·m</button>
+    <div class="sgs" id="sgs" aria-hidden="true"></div>
+  </header>
+  <div class="tb" id="tb" role="timer" hidden><b></b><span>pour monter la pièce</span><button type="button">Arrêter</button></div>
+  <div class="pb" id="pb"></div>
+  <footer class="pf"><button type="button" class="ic" id="prev" aria-label="Fenêtre précédente"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="go" id="next"></button><button type="button" class="txt" id="skip"></button></footer>
+</section>
+</main>
+
+<dialog id="tq" aria-labelledby="tqt"><div class="dh"><h2 id="tqt">Couples de serrage</h2><button type="button" class="ic" data-close aria-label="Fermer"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="cpl"></div></dialog>
+<dialog id="zoom" aria-label="Dessin agrandi"><div class="dh"><p>Touchez un détail, ou écartez deux doigts</p><button type="button" class="ic" id="zm" aria-label="Réduire"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button><button type="button" class="ic" id="zp" aria-label="Agrandir"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><button type="button" class="ic" data-close aria-label="Fermer"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div id="zc"></div></dialog>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="etapes.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
